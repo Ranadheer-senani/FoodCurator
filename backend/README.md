@@ -1,0 +1,1 @@
+run uvicorn main:app --reload to setup backend.
